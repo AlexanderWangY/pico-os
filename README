@@ -1,0 +1,8 @@
+I got my hands on a Pico 2 at microcenter this past weekend and wanted to figure out how to boot and maybe make a RTOS from scratch.
+
+Wishlist:
+- [] Booting RISC-V hazard core(s)
+- [] Setup GPIO and blink a LED
+- [] Figure out what abstractions to make for the RTOS
+- [] Make it (like memory management, process scheduling, etc)
+- [] Run something fun like my a display from my electronics kit
